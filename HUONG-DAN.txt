@@ -1,0 +1,23 @@
+BỘ CÔNG CỤ XÂY DỰNG - HƯỚNG DẪN CÀI ĐẶT NHƯ ỨNG DỤNG (PWA)
+
+Gói này gồm: index.html, manifest.webmanifest, sw.js và các biểu tượng (png).
+Hãy giữ tất cả các file này CÙNG MỘT THƯ MỤC.
+
+1) Đưa lên một địa chỉ https (bắt buộc để cài lên màn hình chính)
+   Cách đơn giản, miễn phí: GitHub Pages, Netlify Drop (app.netlify.com/drop) hoặc Cloudflare Pages.
+   - Netlify Drop: kéo thả cả thư mục giải nén vào trang, nhận một địa chỉ https.
+   - GitHub Pages: tạo repository, tải các file lên, bật Settings > Pages.
+   Mở file trực tiếp từ bộ nhớ điện thoại (file://) hoặc gửi qua Zalo/Drive thì KHÔNG cài được.
+
+2) Cài lên màn hình chính
+   - Android (Chrome): mở địa chỉ > menu ⋮ > "Cài đặt ứng dụng" hoặc "Thêm vào màn hình chính".
+   - iPhone/iPad (Safari): mở địa chỉ > nút Chia sẻ > "Thêm vào Màn hình chính".
+   - Máy tính (Chrome/Edge): bấm biểu tượng cài đặt ở cuối thanh địa chỉ.
+
+3) Dùng offline
+   Sau lần mở đầu tiên có mạng, giao diện và dữ liệu có sẵn trong các công cụ mở được khi mất mạng.
+   Bản đồ, dữ liệu thời tiết của công cụ vi khí hậu và các liên kết ngoài vẫn cần mạng.
+
+4) Lưu ý
+   Tính năng "Cập nhật ngay" của công cụ Pháp lý/PCCC chỉ chạy khi mở trong claude.ai, không chạy trong ứng dụng đã cài.
+   Khi sửa file, đổi số phiên bản (const V) trong sw.js để điện thoại nhận bản mới.
