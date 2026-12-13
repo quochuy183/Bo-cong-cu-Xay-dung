@@ -1,0 +1,17 @@
+{
+  "name": "Bộ công cụ xây dựng",
+  "short_name": "Công cụ XD",
+  "description": "Bộ công cụ tra cứu pháp lý, quy hoạch, tính toán thiết kế và thi công.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1b2230",
+  "theme_color": "#1b2230",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
